@@ -1,0 +1,13 @@
+# Wildcat Capital Insights theme: matches the Assignment 7 Power BI report
+# (one blue accent, grey for context). Community Cloud reads this file only from
+# the ROOT of the repo, so a copy lives at mis3060-bi-ai/.streamlit/config.toml too.
+[theme]
+base = "light"
+primaryColor = "#118DFF"              # widgets and selected chips: the report's accent blue
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FA"  # sidebar and inputs: light grey-blue
+textColor = "#252423"                 # Power BI's default dark text
+font = "sans serif"
+
+[server]
+headless = true
